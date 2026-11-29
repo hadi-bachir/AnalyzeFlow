@@ -256,7 +256,7 @@ Group project at Lincoln University College, 2026.
 | JR-Sitraka | DataBase |
 | Adam Ali | Front-End |
 
-## License
+## LICENSE
 
 MIT License
 

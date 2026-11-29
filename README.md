@@ -22,7 +22,7 @@ It was built as a group project for *Information System Analysis and Design* at 
 - [Deployment](#deployment)
 - [Documentation](#documentation)
 - [Team](#team)
-- [License](#license)
+- [LICENSE](#LICENSE)
 
 ---
 

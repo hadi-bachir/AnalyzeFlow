@@ -252,9 +252,9 @@ Group project at Lincoln University College, 2026.
 | Name | Role |
 | --- | --- |
 | Hadi Bachir | Analysis, project report and documentation, presentation |
-| Anan Kher Bek | [add role] |
-| JR-Sitraka | [add role] |
-| Adam Ali | [add role] |
+| Anan Kher Bek | Back-End |
+| JR-Sitraka | DataBase |
+| Adam Ali | Front-End |
 
 ## License
 
